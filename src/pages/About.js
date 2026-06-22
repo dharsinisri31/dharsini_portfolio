@@ -1,5 +1,5 @@
 import React from 'react';
-import { FiUser, FiMail, FiPhone, FiMapPin, FiCode } from 'react-icons/fi';
+import { FiUser, FiMail, FiPhone, FiCode } from 'react-icons/fi';
 import { FaGraduationCap } from 'react-icons/fa';
 import './About.css';
 
