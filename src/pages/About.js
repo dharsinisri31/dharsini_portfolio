@@ -20,7 +20,7 @@ export default function About() {
             </div>
             <div className="avatar-badge">
               <FaGraduationCap size={14} />
-              <span>B.Tech AI & DS</span>
+              <span>B.Tech AIDS</span>
             </div>
           </div>
 
@@ -28,8 +28,7 @@ export default function About() {
             {[
               { icon: <FiUser />, label: 'Name', value: 'Dharsini Sri V S' },
               { icon: <FiMail />, label: 'Email', value: 'dharsinisri2007@gmail.com' },
-              { icon: <FiPhone />, label: 'Phone', value: '+91 9360696435' },
-              { icon: <FiMapPin />, label: 'Location', value: 'Tamil Nadu, India' },
+              { icon: <FiPhone />, label: 'Phone', value: '+91 9360696435' }
             ].map(info => (
               <div className="info-item" key={info.label}>
                 <span className="info-icon">{info.icon}</span>
@@ -45,7 +44,7 @@ export default function About() {
         <div className="about-right">
           <h3 className="about-heading">Passionate about AI & Full-Stack Development</h3>
           <p className="about-text">
-            I'm a first-year B.Tech student in Artificial Intelligence and Data Science at 
+            I'm  B.Tech student in Artificial Intelligence and Data Science at 
             Kongu Engineering College, with a strong passion for building intelligent systems 
             and modern web applications. My journey blends the analytical rigor of AI with 
             the creativity of full-stack development.
@@ -56,17 +55,12 @@ export default function About() {
             side, I work with TensorFlow, PyTorch, and Keras for Machine Learning and 
             Deep Learning projects.
           </p>
-          <p className="about-text">
-            With 200+ LeetCode problems solved in Java, I constantly sharpen my 
-            problem-solving skills. I believe that great software is built at the 
-            intersection of technical expertise, creativity, and a user-first mindset.
-          </p>
 
           <div className="about-highlights">
             {[
-              { icon: <FiCode />, title: 'Full-Stack Dev', desc: 'MERN Stack expertise' },
+              { icon: <FiCode />, title: 'Full-Stack', desc: 'MERN Stack expertise' },
               { icon: '🧠', title: 'AI & ML', desc: 'Deep Learning & Analytics' },
-              { icon: '⚡', title: 'Problem Solver', desc: '200+ LeetCode solved' },
+              { icon: '⚡', title: 'Problem Solver', desc: '150+ LeetCode solved' },
             ].map(h => (
               <div className="highlight-card" key={h.title}>
                 <span className="highlight-icon">{h.icon}</span>

@@ -25,9 +25,8 @@ export default function Contact() {
       <div className="contact-grid">
         <div className="contact-info">
           <p className="contact-intro">
-            I'm always open to new opportunities, collaborations, and interesting conversations. 
-            Whether you have a project in mind or just want to say hi — drop me a message!
-          </p>
+            I'm always open to new opportunities, collaborations. 
+             </p>
 
           <div className="contact-items">
             {[
@@ -51,7 +50,7 @@ export default function Contact() {
           </div>
 
           <div className="contact-socials">
-            <a href="https://linkedin.com/in/dharsinisri" target="_blank" rel="noopener noreferrer" className="social-btn">
+            <a href="https://www.linkedin.com/in/dharsini-sri-8a13b3368/" target="_blank" rel="noopener noreferrer" className="social-btn">
               <FiLinkedin size={20} />
               <span>LinkedIn</span>
             </a>
@@ -69,7 +68,7 @@ export default function Contact() {
               <input
                 type="text"
                 name="name"
-                placeholder="John Doe"
+                placeholder="dharsini"
                 value={form.name}
                 onChange={handleChange}
                 required
@@ -80,7 +79,7 @@ export default function Contact() {
               <input
                 type="email"
                 name="email"
-                placeholder="john@example.com"
+                placeholder="sri@example.com"
                 value={form.email}
                 onChange={handleChange}
                 required

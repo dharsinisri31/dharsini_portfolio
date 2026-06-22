@@ -68,7 +68,7 @@ export default function Home() {
         <p className="home-desc">
           Passionate about building intelligent systems and full-stack applications. 
           Currently pursuing B.Tech in AI & Data Science at Kongu Engineering College, 
-          with 200+ LeetCode problems solved and hands-on project experience.
+          with 150+ LeetCode problems solved and hands-on project experience.
         </p>
 
         <div className="home-actions">
@@ -90,7 +90,7 @@ export default function Home() {
 
         <div className="social-row">
           <a
-            href="https://linkedin.com/in/dharsinisri"
+            href="https://www.linkedin.com/in/dharsini-sri-8a13b3368/"
             target="_blank"
             rel="noopener noreferrer"
             className="social-link"
@@ -121,9 +121,8 @@ export default function Home() {
       <div className="home-stats container">
         {[
           { number: '8.34', label: 'CGPA', suffix: '' },
-          { number: '200', label: 'LeetCode Problems', suffix: '+' },
+          { number: '150', label: 'LeetCode Problems', suffix: '+' },
           { number: '3', label: 'Projects Built', suffix: '' },
-          { number: '2024', label: 'Batch', suffix: '' },
         ].map((stat) => (
           <div className="stat-item" key={stat.label}>
             <span className="stat-number">{stat.number}<span className="stat-suffix">{stat.suffix}</span></span>
