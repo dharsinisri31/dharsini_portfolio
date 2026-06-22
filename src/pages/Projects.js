@@ -1,5 +1,5 @@
 import React from 'react';
-import { FiGithub, FiExternalLink, FiCalendar } from 'react-icons/fi';
+import { FiGithub, FiCalendar } from 'react-icons/fi';
 import { SiPython, SiReact, SiMongodb, SiNodedotjs, SiExpress } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa';
 import './Projects.css';

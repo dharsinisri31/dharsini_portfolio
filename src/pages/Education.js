@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaGraduationCap, FaSchool, FaStar } from 'react-icons/fa';
+import { FaGraduationCap, FaSchool } from 'react-icons/fa';
 import { FiCalendar, FiAward } from 'react-icons/fi';
 import './Education.css';
 
